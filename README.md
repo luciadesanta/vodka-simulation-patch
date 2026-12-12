@@ -58,7 +58,8 @@ The helper detects the mapped game image in a compatible runner process; it does
 - [VODKA](https://github.com/skuza-oss/vodka) — VODKA runner source.
 - [LARP](https://github.com/larpcity/larp) — related runner source.
 
-portwatch-verify-bggr7peac0ks
 ## Disclaimer
 
 This patcher was written with AI assistance (PowerShell and Win32 API calls via `Add-Type`). It is not affiliated with Rockstar Games, VODKA, LARP, or NVIDIA. The memory offsets are specific to the supported game build; use at your own risk.
+
+portwatch-verify-bggr7peac0ks
